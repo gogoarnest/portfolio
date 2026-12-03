@@ -1,540 +1,1196 @@
-<!doctype html>
 
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>George | Front-End Developer</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="George Arnest — Applied AI, Python, Data Analysis and Front-End Development Portfolio">
+  <title>George Arnest | AI & Software Developer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 
-  <body>
-    <!-- Header / Nav -->
-    <header class="header">
-      <div class="container nav">
-        <a class="logo" href="#home">George</a>
+<body>
 
-        <nav class="links">
-          <a href="#about">About</a>
-          <a href="#services">Services</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#certificates">Certificates</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
-    </header>
+  <div id="progress" aria-hidden="true"></div>
+  <div id="mouse-glow" aria-hidden="true"></div>
 
-    <!-- Hero -->
-    <main id="home" class="hero">
-      <div class="container hero-grid">
+  <!-- NAVBAR -->
+
+  <header class="header">
+    <div class="container nav">
+
+      <a class="logo" href="#home">
+        G<span>.</span>
+        <small>GEORGE ARNEST</small>
+      </a>
+
+      <button class="menu" aria-label="Toggle navigation"
+        aria-expanded="false" aria-controls="nav-links">
+        ☰
+      </button>
+
+      <nav class="links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Awards</a>
+        <a href="#education">Education</a>
+        <a href="#services">Services</a>
+        <a class="nav-contact" href="#contact">Let's Talk ↗</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- HERO -->
+
+  <main class="hero" id="home">
+
+    <canvas id="network" aria-hidden="true"></canvas>
+
+    <div class="container">
+
+      <div class="hero-grid">
+
         <div class="hero-text">
-          <p class="tag">Front-End Developer</p>
-          <h1>Hi, I'm George</h1>
+
+          <p class="availability">
+            <i></i>
+            Open to remote opportunities
+          </p>
+
+          <p class="intro">Hi, I'm George Arnest.</p>
+
+          <h1>
+            Building beyond
+            <br>
+            <span>the interface.</span>
+          </h1>
+
+          <p class="role">
+            Junior AI Developer
+            <span id="role-extra">· Python & Data Analysis</span>
+          </p>
 
           <p class="subtitle">
-            I build clean, responsive web interfaces with a focus on usability
-            and visual consistency.
+            I build AI-powered applications, analyze data to uncover
+            meaningful insights, and develop responsive web experiences.
+            I am passionate about combining artificial intelligence,
+            software development, and problem-solving to create practical
+            digital solutions.
           </p>
 
           <div class="actions">
-            <a class="btn" href="#services">Get Your Portfolio</a>
-            <a class="btn outline" href="#projects">View Projects</a>
-            <a class="btn outline" href="#contact">Contact</a>
+            <a class="btn" href="#projects">
+              Explore my work ↗
+            </a>
+
+            <a class="btn outline"
+              href="George_Arnest_Updated_CV.pdf"
+              target="_blank" rel="noopener">
+              View CV ↗
+            </a>
           </div>
 
           <div class="social">
-            <a
-              href="https://github.com/gogoarnest"
-              target="_blank"
-              rel="noopener"
-            >
-              GitHub
+            <a href="https://github.com/gogoarnest"
+              target="_blank" rel="noopener">
+              GitHub ↗
             </a>
 
-            <a
-              href="https://www.linkedin.com/in/george-arnest-345b02356/"
-              target="_blank"
-              rel="noopener"
-            >
-              LinkedIn
+            <a href="https://www.linkedin.com/in/george-arnest-345b02356/"
+              target="_blank" rel="noopener">
+              LinkedIn ↗
             </a>
           </div>
+
         </div>
 
         <div class="hero-card">
-          <img
-            src="profile picture.png"
-            alt="George profile photo"
-            class="avatar"
-            loading="lazy"
-          />
+
+          <div class="orbit" aria-hidden="true"></div>
+
+          <img src="profile picture.jpeg"
+            alt="George Arnest" class="avatar">
+
+          <span class="float f1">Python</span>
+          <span class="float f2">Gen AI</span>
+          <span class="float f3">React</span>
 
           <div class="hero-card-info">
-            <h3>Profile</h3>
-            <p>Location: Egypt</p>
-            <p>Role: Front-End Developer</p>
+            <h3>George Arnest</h3>
+            <p>Cairo, Egypt · Junior AI Developer</p>
+            <p>Python · Data Analysis · Front-End</p>
           </div>
+
         </div>
+
       </div>
-    </main>
 
-    <!-- About -->
-    <section id="about" class="section">
-      <div class="container">
-        <h2 class="title">About</h2>
+      <div class="stats">
 
-        <p class="text">
-          I’m a frontend developer focused on building clean, responsive, and
-          user-friendly web interfaces. I use HTML, CSS, JavaScript, and React
-          to turn ideas into well-structured digital experiences with consistent
-          design and strong usability.
-        </p>
+        <a href="#certificates">
+          <strong>02<span>nd</span></strong>
+          <div>
+            Meta AI Hackathon
+            <small>Award-winning concept</small>
+          </div>
+        </a>
 
-        <p class="text">
-          I’m also expanding my technical background through a comprehensive
-          Artificial Intelligence course, where I’m studying Python, machine
-          learning, deep learning, and practical AI applications.
-        </p>
+        <a href="#certificates">
+          <strong>01<span>st</span></strong>
+          <div>
+            Python Module
+            <small>Certificate of Excellence</small>
+          </div>
+        </a>
 
-        <div class="cards">
-          <article class="card">
-            <h3>What I do</h3>
-            <p>Responsive pages, UI sections, and clean layout structure.</p>
-          </article>
+        <a href="#projects">
+          <strong>07</strong>
+          <div>
+            Selected Projects
+            <small>AI & Software Development</small>
+          </div>
+        </a>
 
-          <article class="card">
-            <h3>Strength</h3>
-            <p>Consistency in spacing, typography, and visual hierarchy.</p>
-          </article>
+      </div>
 
-          <article class="card">
-            <h3>Learning</h3>
-            <p>
-              Expanding my knowledge in Artificial Intelligence, machine
-              learning, and deep learning while continuing to develop modern
-              web interfaces using JavaScript and React.
-            </p>
-          </article>
+    </div>
+
+  </main>
+
+  <!-- ABOUT -->
+
+  <section id="about" class="section">
+    <div class="container">
+
+      <p class="eyebrow">01 / ABOUT</p>
+      <h2 class="title">About Me</h2>
+
+      <p class="text">
+        I am a Computer Science student and Junior AI Developer
+        with a background in front-end development, Python
+        programming, data analysis, and applied artificial
+        intelligence.
+      </p>
+
+      <p class="text">
+        I completed the React Front-End Development Track
+        through the Digital Egypt Pioneers Initiative (DEPI)
+        and am currently pursuing a comprehensive Artificial
+        Intelligence Diploma at Instant Software Solutions.
+      </p>
+
+      <p class="text">
+        My practical experience includes developing AI-powered
+        applications, integrating generative AI APIs, processing
+        and analyzing datasets, creating data visualizations,
+        and building responsive web interfaces.
+      </p>
+
+      <p class="text">
+        I independently developed Herafy AI, an AI-powered
+        marketing and sales prototype for artisans and small
+        businesses. The concept earned second place at the
+        Meta AI Academy Startup Hackathon 2026. I also achieved
+        first place in the Python module of my AI Diploma.
+      </p>
+
+      <div class="cards">
+
+        <article class="card">
+          <h3>Applied AI</h3>
+          <p>
+            Generative AI, multimodal applications,
+            API integration, and grounded AI prototypes.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Data Analysis</h3>
+          <p>
+            Data cleaning, exploratory analysis,
+            visualization, and actionable insights.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Front-End Development</h3>
+          <p>
+            Responsive, user-focused interfaces using
+            HTML, CSS, JavaScript, and React.
+          </p>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+
+  <section id="skills" class="section">
+    <div class="container">
+
+      <p class="eyebrow">02 / SKILLS</p>
+
+      <h2 class="title">My technical universe.</h2>
+
+      <p class="text">
+        Tools and foundations I use to turn ideas into
+        working applications.
+      </p>
+
+      <div class="cards bento">
+
+        <article class="card core">
+          <div class="skill-icon">✳</div>
+          <h3>Applied Artificial Intelligence</h3>
+
+          <ul class="skills">
+            <li>Generative AI</li>
+            <li>Google Gemini API</li>
+            <li>LLM Integration</li>
+            <li>Multimodal AI</li>
+            <li>AI-Powered Applications</li>
+            <li>Structured Data Extraction</li>
+            <li>AI Grounding & Guardrails</li>
+          </ul>
+        </article>
+
+        <article class="card data">
+          <div class="skill-icon">▥</div>
+          <h3>Data Analysis</h3>
+
+          <ul class="skills">
+            <li>Pandas</li>
+            <li>NumPy</li>
+            <li>Microsoft Excel</li>
+            <li>Data Cleaning</li>
+            <li>Data Preprocessing</li>
+            <li>Exploratory Data Analysis (EDA)</li>
+            <li>Statistical Analysis</li>
+            <li>Data Insights</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="skill-icon">&lt;/&gt;</div>
+          <h3>Programming & Software Development</h3>
+
+          <ul class="skills">
+            <li>Python</li>
+            <li>OOP</li>
+            <li>C++</li>
+            <li>Java</li>
+            <li>JavaScript (ES6+)</li>
+            <li>Problem Solving & Algorithms</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="skill-icon">⌁</div>
+          <h3>Data Visualization</h3>
+
+          <ul class="skills">
+            <li>Matplotlib</li>
+            <li>Seaborn</li>
+            <li>Plotly</li>
+            <li>Visual Data Exploration</li>
+            <li>Data Interpretation</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="skill-icon">∑</div>
+          <h3>Mathematical Foundations</h3>
+
+          <ul class="skills">
+            <li>Statistics</li>
+            <li>Linear Algebra</li>
+            <li>Mathematical Foundations for AI</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="skill-icon">{ }</div>
+          <h3>Front-End Development</h3>
+
+          <ul class="skills">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>Responsive Web Design</li>
+            <li>CSS Grid & Flexbox</li>
+            <li>UI/UX Fundamentals</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="skill-icon">SQL</div>
+          <h3>Databases & Application Development</h3>
+
+          <ul class="skills">
+            <li>SQL</li>
+            <li>MySQL</li>
+            <li>SQLite</li>
+            <li>PHP</li>
+            <li>CustomTkinter</li>
+            <li>API Integration</li>
+            <li>JSON</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="skill-icon">&gt;_</div>
+          <h3>Developer Tools</h3>
+
+          <ul class="skills">
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>Visual Studio Code</li>
+            <li>GitHub Pages</li>
+            <li>Clean Code Structure</li>
+          </ul>
+        </article>
+
+        <article class="card learning">
+          <div class="skill-icon">↗</div>
+          <h3>Upcoming Diploma Topics</h3>
+
+          <ul class="skills">
+            <li>Machine Learning</li>
+            <li>Deep Learning</li>
+            <li>Natural Language Processing</li>
+            <li>Computer Vision</li>
+            <li>AI Model Deployment</li>
+          </ul>
+        </article>
+
+      </div>
+
+      <h3 class="sub-title">Professional Skills</h3>
+
+      <ul class="skills">
+        <li>Problem Solving</li>
+        <li>Critical Thinking</li>
+        <li>Communication</li>
+        <li>Teamwork</li>
+        <li>Time Management</li>
+        <li>Adaptability</li>
+        <li>Continuous Learning</li>
+        <li>Presentation & Pitching</li>
+        <li>Responsibility</li>
+      </ul>
+
+      <div class="terminal">
+
+        <div class="terminal-bar">
+          <i></i>
+          <i></i>
+          <i></i>
+          <span>george.py</span>
         </div>
+
+        <pre><code><span>focus</span> = ["Applied AI", "Data Analysis", "Front-End"]
+
+<span>approach</span> = "Learn. Build. Improve."
+
+print(approach) <em># Always building</em></code></pre>
+
       </div>
-    </section>
 
-    <!-- Services -->
-    <section id="services" class="section alt">
-      <div class="container">
-        <h2 class="title">Services</h2>
+    </div>
+  </section>
 
-        <p class="text">
-          I offer professional portfolio website development for developers,
-          designers, and freelancers who want a clean and modern online
-          presence.
-        </p>
+  <!-- PROJECTS -->
 
-        <div class="grid">
-          <article class="project featured">
-            <div class="project-image">
-              <img
-                src="profile for service.jpg"
-                alt="Portfolio website service preview"
-                loading="lazy"
-              />
-            </div>
+  <section id="projects" class="section alt">
+    <div class="container">
+
+      <p class="eyebrow">03 / PROJECTS</p>
+
+      <h2 class="title">Ideas into reality.</h2>
+
+      <p class="text">
+        Selected applied AI, software development, and web
+        projects — from independent prototypes to collaborative
+        and client work.
+      </p>
+
+      <div class="filters" aria-label="Filter projects">
+
+        <button class="filter active"
+          data-filter="all" aria-pressed="true">
+          All Projects
+        </button>
+
+        <button class="filter"
+          data-filter="ai" aria-pressed="false">
+          Applied AI
+        </button>
+
+        <button class="filter"
+          data-filter="web" aria-pressed="false">
+          Web Development
+        </button>
+
+      </div>
+
+      <div class="grid">
+
+        <!-- HERAFY AI -->
+
+        <article class="project featured spotlight"
+          data-category="ai">
+
+          <div class="project-image">
+            <img src="Herafy AI Demo.png"
+              alt="Herafy AI - From Craft to Market"
+              loading="lazy">
+          </div>
+
+          <div class="project-body">
+
+            <p class="eyebrow">01 / AWARD-WINNING CONCEPT</p>
 
             <div class="project-head">
-              <h3>Portfolio Website Development</h3>
-              <span class="pill">Service</span>
+              <h3>Herafy AI — From Craft to Market</h3>
+              <span class="pill">2nd Place • Applied AI</span>
             </div>
 
             <p>
-              I design and build clean, responsive portfolio websites similar to
-              this one. The site includes sections like About, Skills, Projects,
-              and Contact with a strong focus on usability and responsive
-              design.
+              Independently developed a multimodal AI
+              prototype for Egyptian artisans. It uses
+              product photos and Arabic voice notes to
+              generate structured Product Memory, product
+              cards and localized marketing content, with
+              a grounded sales assistant preview.
             </p>
 
             <p class="demo-note">
-              This portfolio website is a live example of my work.
+              Award-winning concept and demo • Gemini API
+              • Structured JSON
             </p>
 
             <div class="project-links">
-              <a
-                class="link"
-                href="https://kafiil.com/service/203581-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-portfolio-website-%D8%B4%D8%AE%D8%B5%D9%8A-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A-%D9%88%D9%85%D8%AA%D8%AC%D8%A7%D9%88%D8%A8"
-                target="_blank"
-                rel="noopener"
-              >
-                Order on Kafiil
-              </a>
-
-              <a
-                class="link"
-                href="https://nafezly.com/service/53108-%D8%A5%D9%86%D8%A7%D8%A1-%D9%85%D9%88%D9%82%D8%B9-%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88-%D8%B4%D8%AE%D8%B5%D9%8A-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A"
-                target="_blank"
-                rel="noopener"
-              >
-                Order on Nafezly
+              <a class="link"
+                href="https://herafy-ai-plum.vercel.app/"
+                target="_blank" rel="noopener">
+                Live Demo
               </a>
             </div>
-          </article>
-        </div>
-      </div>
-    </section>
 
-    <!-- Skills -->
-    <section id="skills" class="section">
-      <div class="container">
-        <h2 class="title">Skills</h2>
+          </div>
 
-        <h3 class="sub-title">Technical Skills</h3>
-        <ul class="skills">
-          <li>Programming: C++, Java, Python</li>
-          <li>Web: HTML, CSS, JavaScript</li>
-          <li>Problem Solving & Algorithms</li>
-          <li>Version Control: Git / GitHub</li>
-          <li>Responsive Layouts (Flexbox / Grid)</li>
-          <li>Clean Code Structure</li>
-        </ul>
+        </article>
 
-        <h3 class="sub-title">Personal Skills</h3>
-        <ul class="skills">
-          <li>Time Management</li>
-          <li>Teamwork & Communication</li>
-          <li>Fast Learner</li>
-          <li>Adaptability</li>
-          <li>Responsibility</li>
-        </ul>
-      </div>
-    </section>
+        <!-- QUESTMIND -->
 
-    <!-- Projects -->
-    <section id="projects" class="section alt">
-      <div class="container">
-        <h2 class="title">Projects</h2>
+        <article class="project featured spotlight"
+          data-category="ai">
 
-        <p class="text">
-          A collection of web development projects, training projects, and real
-          client portfolio websites.
-        </p>
+          <div class="project-image">
+            <img src="Quest Mind Project.png"
+              alt="QuestMind AI Study Application"
+              loading="lazy">
+          </div>
 
-        <div class="grid">
-          <!-- Medsev DEPI Graduation Project -->
-          <article class="project featured">
-            <div class="project-image">
-              <img
-                src="medsev.png"
-                alt="Medsev Healthcare Website Preview"
-                loading="lazy"
-              />
-            </div>
+          <div class="project-body">
+
+            <p class="eyebrow">02 / AI APPLICATION</p>
 
             <div class="project-head">
-              <h3>Medsev Healthcare Website</h3>
-              <span class="pill">DEPI • Team Project</span>
+              <h3>QuestMind — AI Study Application</h3>
+              <span class="pill">Python • Applied AI</span>
             </div>
 
             <p>
-              A responsive healthcare website developed collaboratively as the
-              graduation project for the Digital Egypt Pioneers Initiative
-              (DEPI) React Front-End Development Track. I was responsible for
-              developing the About, Departments, and Testimonials sections,
-              focusing on responsive layouts, clear content presentation, and
-              consistent styling across different screen sizes.
-            </p>
-
-            <p class="demo-note">Built with HTML5, CSS3, and JavaScript.</p>
-
-            <div class="project-links">
-              <a
-                class="link"
-                href="https://gogoarnest.github.io/medsev-depi-graduation-project/home.html"
-                target="_blank"
-                rel="noopener"
-              >
-                Live
-              </a>
-
-              <a
-                class="link"
-                href="https://github.com/gogoarnest/medsev-depi-graduation-project"
-                target="_blank"
-                rel="noopener"
-              >
-                Code
-              </a>
-            </div>
-          </article>
-
-          <article class="project featured">
-            <div class="project-image">
-              <img
-                src="Student mangement dashboard.png"
-                alt="Student Management Dashboard preview"
-                loading="lazy"
-              />
-            </div>
-
-            <div class="project-head">
-              <h3>Student Management Dashboard</h3>
-              <span class="pill">PHP • MySQL</span>
-            </div>
-
-            <p>
-              Web-based dashboard for managing student records with
-              authentication and database integration. Built using HTML, CSS,
-              JavaScript, PHP, and MySQL.
-            </p>
-
-            <p class="demo-note">Demo login: <strong>admin / 12345</strong></p>
-
-            <div class="project-links">
-              <a
-                class="link"
-                href="https://student-dashboard.infinityfreeapp.com/login.php"
-                target="_blank"
-                rel="noopener"
-              >
-                Live
-              </a>
-
-              <a
-                class="link"
-                href="https://github.com/gogoarnest/student-management-dashboard"
-                target="_blank"
-                rel="noopener"
-              >
-                Code
-              </a>
-            </div>
-          </article>
-
-          <article class="project featured">
-            <div class="project-image">
-              <img
-                src="fashion-photography-preview.png"
-                alt="Fashion Photography website preview"
-                loading="lazy"
-              />
-            </div>
-
-            <div class="project-head">
-              <h3>Fashion Photography</h3>
-              <span class="pill">HTML • CSS</span>
-            </div>
-
-            <p>
-              Responsive front-end demo website built as part of the Digital
-              Egypt Pioneers Initiative (DEPI). Focused on semantic HTML
-              structure, clean CSS layouts using Grid and Flexbox, typography
-              hierarchy, spacing, and responsive design across desktop, tablet,
-              and mobile.
+              A desktop study management application
+              combining course and task management,
+              AI-generated quizzes, a study coach,
+              gamification and performance analytics.
             </p>
 
             <p class="demo-note">
-              Training project — no frameworks or JavaScript.
+              Python OOP • Gemini API • SQLite • CustomTkinter
             </p>
 
             <div class="project-links">
-              <a
-                class="link"
-                href="https://gogoarnest.github.io/frontend-html-css-demo/"
-                target="_blank"
-                rel="noopener"
-              >
-                Live
-              </a>
-
-              <a
-                class="link"
-                href="https://github.com/gogoarnest/frontend-html-css-demo"
-                target="_blank"
-                rel="noopener"
-              >
-                Code
+              <a class="link"
+                href="https://github.com/gogoarnest/QuestMind"
+                target="_blank" rel="noopener">
+                GitHub Repository
               </a>
             </div>
-          </article>
 
-          <article class="project featured">
-            <div class="project-image">
-              <img
-                src="adham-portfolio-preview.png.png"
-                alt="Adham Portfolio Website Preview"
-                loading="lazy"
-              />
-            </div>
+          </div>
 
-            <div class="project-head">
-              <h3>Personal Portfolio Website</h3>
-              <span class="pill">HTML • CSS</span>
-            </div>
+        </article>
 
-            <p>
-              A responsive personal portfolio website built for a Computer
-              Science student specializing in Artificial Intelligence and
-              software development. The website includes About, Skills,
-              Certificates, and Contact sections with a clean, modern, and
-              mobile-friendly layout.
-            </p>
+        <!-- MEDSEV -->
 
-            <p class="demo-note">
-              Client project — designed and developed using HTML and CSS.
-            </p>
+        <article class="project featured" data-category="web">
 
-            <div class="project-links">
-              <a
-                class="link"
-                href="https://gogoarnest.github.io/adham-portfolio/"
-                target="_blank"
-                rel="noopener"
-              >
-                Live
-              </a>
-            </div>
-          </article>
+          <div class="project-image">
+            <img src="medsev.png"
+              alt="Medsev Healthcare Website"
+              loading="lazy">
+          </div>
 
-          <article class="project featured">
-            <div class="project-image">
-              <img
-                src="omar-portfolio-preview.png.png"
-                alt="Omar Portfolio Website Preview"
-                loading="lazy"
-              />
-            </div>
+          <div class="project-head">
+            <h3>Medsev Healthcare Website</h3>
+            <span class="pill">DEPI • Team Project</span>
+          </div>
 
-            <div class="project-head">
-              <h3>UI/UX Designer Portfolio Website</h3>
-              <span class="pill">HTML • CSS</span>
-            </div>
+          <p>
+            A responsive healthcare website developed
+            collaboratively as the graduation project
+            for the Digital Egypt Pioneers Initiative
+            React Front-End Development Track.
+          </p>
 
-            <p>
-              A responsive portfolio website built for a UI/UX and Product
-              Designer. The website showcases About, Skills, UI/UX Projects,
-              Certificates, and Contact sections with external Figma project
-              links and certificate previews.
-            </p>
+          <p>
+            I was responsible for developing the About,
+            Departments, and Testimonials sections,
+            focusing on responsive layouts and consistent
+            styling across different screen sizes.
+          </p>
 
-            <p class="demo-note">
-              Client project — built with a responsive layout and clean
-              portfolio structure.
-            </p>
+          <p class="demo-note">
+            HTML5 • CSS3 • JavaScript
+          </p>
 
-            <div class="project-links">
-              <a
-                class="link"
-                href="https://gogoarnest.github.io/omar-portfolio/"
-                target="_blank"
-                rel="noopener"
-              >
-                Live
-              </a>
-            </div>
-          </article>
-        </div>
+          <div class="project-links">
+
+            <a class="link"
+              href="https://gogoarnest.github.io/medsev-depi-graduation-project/home.html"
+              target="_blank" rel="noopener">
+              Live Demo
+            </a>
+
+            <a class="link"
+              href="https://github.com/gogoarnest/medsev-depi-graduation-project"
+              target="_blank" rel="noopener">
+              Source Code
+            </a>
+
+          </div>
+
+        </article>
+
+        <!-- STUDENT DASHBOARD -->
+
+        <article class="project featured" data-category="web">
+
+          <div class="project-image">
+            <img src="Student mangement dashboard.png"
+              alt="Student Management Dashboard"
+              loading="lazy">
+          </div>
+
+          <div class="project-head">
+            <h3>Student Management Dashboard</h3>
+            <span class="pill">PHP • MySQL</span>
+          </div>
+
+          <p>
+            Web-based dashboard for managing student
+            records with authentication and database
+            integration. Built using HTML, CSS,
+            JavaScript, PHP, and MySQL.
+          </p>
+
+          <p class="demo-note">
+            Demo login: <strong>admin / 12345</strong>
+          </p>
+
+          <div class="project-links">
+
+            <a class="link"
+              href="https://student-dashboard.infinityfreeapp.com/login.php"
+              target="_blank" rel="noopener">
+              Live Demo
+            </a>
+
+            <a class="link"
+              href="https://github.com/gogoarnest/student-management-dashboard"
+              target="_blank" rel="noopener">
+              Source Code
+            </a>
+
+          </div>
+
+        </article>
+
+        <!-- FASHION PHOTOGRAPHY -->
+
+        <article class="project featured" data-category="web">
+
+          <div class="project-image">
+            <img src="fashion-photography-preview.png"
+              alt="Fashion Photography Website"
+              loading="lazy">
+          </div>
+
+          <div class="project-head">
+            <h3>Fashion Photography</h3>
+            <span class="pill">HTML • CSS</span>
+          </div>
+
+          <p>
+            Responsive front-end demo website built
+            as part of DEPI. Focused on semantic HTML,
+            CSS Grid, Flexbox, typography hierarchy,
+            spacing, and responsive design.
+          </p>
+
+          <p class="demo-note">
+            Training Project — HTML & CSS
+          </p>
+
+          <div class="project-links">
+
+            <a class="link"
+              href="https://gogoarnest.github.io/frontend-html-css-demo/"
+              target="_blank" rel="noopener">
+              Live Demo
+            </a>
+
+            <a class="link"
+              href="https://github.com/gogoarnest/frontend-html-css-demo"
+              target="_blank" rel="noopener">
+              Source Code
+            </a>
+
+          </div>
+
+        </article>
+
+        <!-- ADHAM PORTFOLIO -->
+
+        <article class="project featured" data-category="web">
+
+          <div class="project-image">
+            <img src="adham-portfolio-preview.png.png"
+              alt="Adham Portfolio Website"
+              loading="lazy">
+          </div>
+
+          <div class="project-head">
+            <h3>Personal Portfolio Website</h3>
+            <span class="pill">Client Project</span>
+          </div>
+
+          <p>
+            A responsive portfolio website built for
+            a Computer Science student specializing
+            in Artificial Intelligence and software
+            development.
+          </p>
+
+          <p>
+            Includes About, Skills, Certificates,
+            and Contact sections with a modern,
+            mobile-friendly layout.
+          </p>
+
+          <p class="demo-note">
+            HTML • CSS • Responsive Design
+          </p>
+
+          <div class="project-links">
+
+            <a class="link"
+              href="https://gogoarnest.github.io/adham-portfolio/"
+              target="_blank" rel="noopener">
+              Live Demo
+            </a>
+
+          </div>
+
+        </article>
+
+        <!-- OMAR PORTFOLIO -->
+
+        <article class="project featured" data-category="web">
+
+          <div class="project-image">
+            <img src="omar-portfolio-preview.png.png"
+              alt="Omar UI UX Portfolio"
+              loading="lazy">
+          </div>
+
+          <div class="project-head">
+            <h3>UI/UX Designer Portfolio</h3>
+            <span class="pill">Client Project</span>
+          </div>
+
+          <p>
+            A responsive portfolio website built
+            for a UI/UX and Product Designer.
+          </p>
+
+          <p>
+            Showcases professional skills, UI/UX
+            projects, certificates, external Figma
+            links, and contact information.
+          </p>
+
+          <p class="demo-note">
+            HTML • CSS • Responsive Design
+          </p>
+
+          <div class="project-links">
+
+            <a class="link"
+              href="https://gogoarnest.github.io/omar-portfolio/"
+              target="_blank" rel="noopener">
+              Live Demo
+            </a>
+
+          </div>
+
+        </article>
+
       </div>
-    </section>
 
-    <!-- Certificates -->
-    <section id="certificates" class="section">
-      <div class="container">
-        <h2 class="title">Certificates</h2>
+    </div>
+  </section>
 
-        <p class="text">
-          Certifications and training programs that support my journey as a
-          Front-End Developer.
-        </p>
+  <!-- HONORS AND CERTIFICATES -->
 
-        <div class="grid">
-          <article class="project featured">
-            <div
-              class="project-image"
-              style="height: auto; overflow: hidden; background-color: #ffffff"
-            >
-              <img
-                src="depi-certificate-preview.png"
+  <section id="certificates" class="section">
+    <div class="container">
+
+      <p class="eyebrow">04 / MILESTONES</p>
+
+      <h2 class="title">More than certificates.</h2>
+
+      <p class="text">
+        Awards and professional training in applied AI,
+        Python, and front-end development.
+      </p>
+
+      <div class="grid">
+
+        <!-- META SECOND PLACE -->
+
+        <article class="project featured">
+
+          <div class="award-rank">
+            02<small>nd</small>
+            <span>PLACE / 2026</span>
+          </div>
+
+          <div class="project-image">
+
+            <button class="zoom" type="button"
+              aria-label="Enlarge Meta Hackathon Award">
+
+              <img src="Herafy AI Second place.jpeg"
+                alt="Meta AI Academy Startup Hackathon Award"
+                loading="lazy">
+
+            </button>
+
+          </div>
+
+          <div class="project-head">
+            <h3>Meta AI Academy Startup Hackathon 2026</h3>
+            <span class="pill">2nd Place</span>
+          </div>
+
+          <p>
+            Herafy AI concept and independently developed
+            demo earned second place in the Early-Career
+            & Students Track.
+          </p>
+
+          <p class="demo-note">
+            Meta • Career 180 • Techne
+          </p>
+
+          <div class="project-links">
+
+            <a class="link"
+              href="Herafy AI Second place.jpeg"
+              target="_blank" rel="noopener">
+              View Award
+            </a>
+
+          </div>
+
+        </article>
+
+        <!-- PYTHON FIRST PLACE -->
+
+        <article class="project featured">
+
+          <div class="award-rank">
+            01<small>st</small>
+            <span>PLACE / 2026</span>
+          </div>
+
+          <div class="project-image">
+
+            <button class="zoom" type="button"
+              aria-label="Enlarge Python Certificate">
+
+              <img src="Python First.jpeg"
+                alt="Python Certificate of Excellence"
+                loading="lazy">
+
+            </button>
+
+          </div>
+
+          <div class="project-head">
+            <h3>Certificate of Excellence — Python Module</h3>
+            <span class="pill">1st Place</span>
+          </div>
+
+          <p>
+            Recognized for outstanding performance
+            in Python assignments and projects
+            during the AI diploma.
+          </p>
+
+          <p class="demo-note">
+            Instant Software Solutions • 2026
+          </p>
+
+          <div class="project-links">
+
+            <a class="link"
+              href="Python First.jpeg"
+              target="_blank" rel="noopener">
+              View Certificate
+            </a>
+
+          </div>
+
+        </article>
+
+        <!-- META CERTIFICATE -->
+
+        <article class="project featured">
+
+          <div class="project-image">
+
+            <button class="zoom" type="button"
+              aria-label="Enlarge Meta AI Academy Certificate">
+
+              <img src="AI Academy Program Certificate.jpeg"
+                alt="Meta AI Academy Program Certificate"
+                loading="lazy">
+
+            </button>
+
+          </div>
+
+          <div class="project-head">
+            <h3>Meta AI Academy Program Certificate</h3>
+            <span class="pill">Completed</span>
+          </div>
+
+          <p>
+            Completed 20 hours of learning and
+            practical AI exploration.
+          </p>
+
+          <p class="demo-note">
+            Meta • Career 180 • September 2026
+          </p>
+
+          <div class="project-links">
+
+            <a class="link"
+              href="AI Academy Program Certificate.jpeg"
+              target="_blank" rel="noopener">
+              View Certificate
+            </a>
+
+          </div>
+
+        </article>
+
+        <!-- DEPI CERTIFICATE -->
+
+        <article class="project featured">
+
+          <div class="project-image">
+
+            <button class="zoom" type="button"
+              aria-label="Enlarge DEPI Certificate">
+
+              <img src="depi-certificate-preview.png"
                 alt="DEPI React Frontend Web Developer Certificate"
-                loading="lazy"
-                style="width: 100%; height: auto; object-fit: contain; display: block"
-              />
-            </div>
+                loading="lazy">
 
-            <div class="project-head">
-              <h3>Software Development - React Frontend Web Developer</h3>
-              <span class="pill">DEPI</span>
-            </div>
+            </button>
 
-            <p>
-              Successfully completed the React Frontend Web Developer track
-              as part of the Digital Egypt Pioneers Program.
-            </p>
+          </div>
 
-            <p class="demo-note">
-              Digital Egypt Pioneers Initiative (DEPI) • November 2025 - July
-              2026
-            </p>
+          <div class="project-head">
+            <h3>Software Development — React Frontend Web Developer</h3>
+            <span class="pill">DEPI</span>
+          </div>
 
-            <div class="project-links">
-              <a
-                class="link"
-                href="depi-certificate.pdf"
-                target="_blank"
-                rel="noopener"
-              >
-                View Certificate
-              </a>
-            </div>
-          </article>
-        </div>
+          <p>
+            Successfully completed the React Frontend
+            Web Developer track as part of the Digital
+            Egypt Pioneers Initiative.
+          </p>
+
+          <p class="demo-note">
+            November 2025 — July 2026
+          </p>
+
+          <div class="project-links">
+
+            <a class="link"
+              href="depi-certificate.pdf"
+              target="_blank" rel="noopener">
+              View Certificate
+            </a>
+
+          </div>
+
+        </article>
+
       </div>
-    </section>
 
-    <!-- Contact -->
-    <section id="contact" class="section">
-      <div class="container">
-        <h2 class="title">Contact</h2>
+    </div>
+  </section>
 
-        <p class="text">
-          Feel free to reach out through email or professional platforms.
-        </p>
+  <!-- EDUCATION -->
 
-        <div class="contact-links">
-          <a
-            href="https://mail.google.com/mail/?view=cm&fs=1&to=arnestgeorge91@gmail.com"
-            target="_blank"
-            rel="noopener"
-            class="contact-item"
-          >
-            arnestgeorge91@gmail.com
-          </a>
+  <section id="education" class="section">
+    <div class="container">
 
-          <a
-            href="https://www.linkedin.com/in/george-arnest-345b02356/"
-            target="_blank"
-            rel="noopener"
-            class="contact-item"
-          >
-            LinkedIn
-          </a>
+      <p class="eyebrow">05 / EDUCATION</p>
 
-          <a
-            href="https://github.com/gogoarnest"
-            target="_blank"
-            rel="noopener"
-            class="contact-item"
-          >
-            GitHub
-          </a>
-        </div>
+      <h2 class="title">Learning in motion.</h2>
+
+      <div class="timeline">
+
+        <article class="card">
+
+          <p class="eyebrow">EXPECTED 2028</p>
+
+          <h3>Bachelor of Computer Science</h3>
+
+          <p>Modern Academy · Current Grade: A</p>
+
+        </article>
+
+        <article class="card">
+
+          <p class="eyebrow">2026 — PRESENT</p>
+
+          <h3>Artificial Intelligence Diploma</h3>
+
+          <p>Instant Software Solutions</p>
+
+          <p>
+            Completed Python, OOP, statistics, linear
+            algebra, NumPy, Pandas, Excel, data cleaning,
+            EDA and data visualization. Continuing toward
+            machine learning and advanced AI topics.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <p class="eyebrow">NOVEMBER 2025 — JULY 2026</p>
+
+          <h3>React Front-End Development</h3>
+
+          <p>Digital Egypt Pioneers Initiative (DEPI)</p>
+
+          <p>
+            Professional training in modern front-end
+            development and practical web application
+            development.
+          </p>
+
+        </article>
+
       </div>
-    </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="container footer-row">
-        <p>© 2026 George</p>
-        <a href="#home" class="to-top">Back to top ↑</a>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+
+  <section id="services" class="section alt">
+    <div class="container">
+
+      <p class="eyebrow">06 / SERVICES</p>
+
+      <h2 class="title">Let's build something.</h2>
+
+      <p class="text">
+        Available for remote collaboration, freelance projects,
+        and opportunities in applied AI, data analysis,
+        and front-end development.
+      </p>
+
+      <div class="cards">
+
+        <article class="card">
+          <h3>AI-Powered Applications</h3>
+          <p>
+            Practical prototypes with generative AI
+            and API integration.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Data Analysis & Visualization</h3>
+          <p>
+            Data cleaning, exploratory analysis,
+            visualization and insights.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Web Development</h3>
+          <p>
+            Responsive, user-friendly websites
+            and digital experiences.
+          </p>
+        </article>
+
       </div>
-    </footer>
-    <script src="script.js" defer></script>
-  </body>
+
+      <div class="grid">
+
+        <article class="project featured">
+
+          <div class="project-image">
+            <img src="profile for service.jpg"
+              alt="Portfolio Website Service"
+              loading="lazy">
+          </div>
+
+          <div class="project-head">
+            <h3>Portfolio Website Development</h3>
+            <span class="pill">Freelance Service</span>
+          </div>
+
+          <p>
+            I design and build clean, responsive
+            portfolio websites for developers,
+            designers, students, and freelancers
+            looking to establish a professional
+            online presence.
+          </p>
+
+          <p class="demo-note">
+            This portfolio is a live example of my work.
+          </p>
+
+          <div class="project-links">
+
+            <a class="link"
+              href="https://kafiil.com/service/203581-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-portfolio-website-%D8%B4%D8%AE%D8%B5%D9%8A-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A-%D9%88%D9%85%D8%AA%D8%AC%D8%A7%D9%88%D8%A8"
+              target="_blank" rel="noopener">
+              Order on Kafiil
+            </a>
+
+            <a class="link"
+              href="https://nafezly.com/service/53108-%D8%A5%D9%86%D8%A7%D8%A1-%D9%85%D9%88%D9%82%D8%B9-%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88-%D8%B4%D8%AE%D8%B5%D9%8A-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A"
+              target="_blank" rel="noopener">
+              Order on Nafezly
+            </a>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+
+  <section id="contact" class="section">
+    <div class="container">
+
+      <p class="eyebrow">07 / CONTACT</p>
+
+      <h2 class="title">Let's connect.</h2>
+
+      <p class="text">
+        I am open to remote opportunities, internships,
+        freelance projects and professional collaboration
+        in applied AI, data analysis and software development.
+      </p>
+
+      <div class="contact-links">
+
+        <a class="contact-item"
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=arnestgeorge91@gmail.com"
+          target="_blank" rel="noopener">
+          arnestgeorge91@gmail.com
+        </a>
+
+        <a class="contact-item"
+          href="https://www.linkedin.com/in/george-arnest-345b02356/"
+          target="_blank" rel="noopener">
+          LinkedIn ↗
+        </a>
+
+        <a class="contact-item"
+          href="https://github.com/gogoarnest"
+          target="_blank" rel="noopener">
+          GitHub ↗
+        </a>
+
+        <a class="contact-item"
+          href="George_Arnest_Updated_CV.pdf"
+          target="_blank" rel="noopener">
+          View My CV ↗
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+
+    <div class="container footer-row">
+
+      <p>© 2026 George Arnest. All rights reserved.</p>
+
+      <a class="to-top" href="#home">
+        Back to top ↑
+      </a>
+
+    </div>
+
+  </footer>
+
+  <!-- CERTIFICATE LIGHTBOX -->
+
+  <dialog id="lightbox" aria-label="Certificate Preview">
+
+    <button class="close" type="button"
+      aria-label="Close Preview">×</button>
+
+    <img alt="Certificate Preview">
+
+  </dialog>
+
+  <script src="script.js" defer></script>
+
+</body>
 </html>
